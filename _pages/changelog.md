@@ -10,6 +10,71 @@ include_in_header: true
 
 
 ### <a name="upcoming"></a>[`Upcoming`](#upcoming)
+# <a name="2.8.0"></a>**[Version 2.8.0](#2.8.0)**
+##### Highlighted Changes
+* Records & Achievements tracks your personal weather records and lets you earn trophies for weather milestones, forecast streaks, exploring the app, and more. Your progress syncs through iCloud.
+* Explore live Sun and Moon details on the Weather screen and add the new Astronomy widget to your Home Screen.
+* The new Interactive Chart widget switches between hourly and daily forecasts right on your Home Screen.
+
+##### New Features
+* App (Astronomy): Tap the Astronomy card for daylight and twilight times, moonrise and moonset, illumination, and upcoming moon phases. Switch between Sun and Moon on the card or detail screen, and choose whether the card appears above or below the daily forecast.
+* App (Forecast): Tap the Next 24 Hours or Upcoming Days heading or summary to open the detail charts with the metric already selected in that section.
+* App (Records & Achievements): Find your records, statistics, trophy progress, and anniversaries in More, or add Records & Achievements to the tab bar.
+* App (Records & Achievements): Start tracking for a future year-in-review feature.
+* Widgets (Astronomy): Available in small, medium, and large. See the moon phase and next sunrise or sunset at a glance, switch between Sun and Moon tracks on medium, or see both tracks together on large.
+* Widgets (Charts): The Interactive Chart widget comes in small and medium, with current conditions alongside the switcher on medium.
+* Widgets (Charts): The combined Hourly + Daily Chart widget now distinguishes its daily section with shading and adds section titles on large.
+
+##### Bug Fixes
+* App (Astronomy): The Sun and Moon tracks now advance to the next rise and set after the body goes below the horizon, including Moon events that span midnight.
+* App (Astronomy): Changes to Sun details, Moon details, and solar endpoints now save when you dismiss Settings directly from those screens.
+* App (History): Fixed rainfall totals and averages after changing precipitation units, and prevented older requests from overwriting the history you've since selected.
+* App (Locations): Removed the Favorite action from Home, which already counts as a favorite.
+* App (Weather): Fixed the Gold refresh countdown to use the same schedule as weather updates. The footer now shows when a refresh is available.
+
+### <a name="changelog"></a>[`Latest`](#changelog)
+# <a name="2.7.1"></a>**[Version 2.7.1](#2.7.1)**
+##### Bug Fixes
+* App (UI): Fixed a layout issue with iPad when the keyboard appears.
+
+# <a name="2.7.0"></a>**[Version 2.7.0](#2.7.0)**
+##### Highlighted Changes
+* New Astronomy section on the Weather screen with sun and moon information, daylight and golden hour times, moon phases, and customizable details.
+* Get notified on the day your selected moon phases occur, at a local time you choose. (Silver or Gold subscription required)
+* Expanded forecast details with more daily metrics, charts that scroll through the remaining hourly forecast, and shared Hourly and Daily data ordering.
+
+##### New Features
+* App (Astronomy): Choose Detailed, Simple, or Off in Display settings. Customize solar endpoints, reorder sun and moon details, and switch between them on tap or automatically.
+* App (Daily): Added feels-like temperature, dew point, humidity, cloud cover, and pressure ranges to the daily forecast and detail charts.
+* App (Detail): Hourly detail screen charts now include the remaining loaded forecast with weekday/date labels and dividers at day boundaries. Daily charts have clearer ranges, scales, selection markers, and scrolling on compact screens.
+* App (Detail): Hourly and Daily details now share alphabetical, abnormality, and custom ordering, with the order editor available from both settings pages.
+* App (Icons): Add an icon exclusively for Gold subscribers
+* App (Notifications): Added moon phase notifications with individual phase selection, upcoming occurrence dates, and a shared delivery time.
+* App (Notifications): The settings overview now summarizes each category's configuration and highlights enabled threshold alerts with no active rules.
+* App (Precipitation): Updated minute-by-minute precipitation charts in the app and Forecast widgets with clearer lines and distinct rain, hail, and snow colors.
+* App (UI): Updated app and widget color assets to Display P3.
+* App (Wind): Simplified current-weather wind direction labels to eight compass directions, such as N and SW.
+
+##### Bug Fixes
+* App (Charts): Fixed exaggerated temperature changes in chart widgets and favorite-location forecasts when temperatures are nearly constant.
+* App (Daily): Smoothed out the UI when expanding a day's hourly weather.
+* App (Detail): Made narrow forecast-detail columns easier to expand (for example, for the iPhone Duo with the sidebar expanded).
+* App (Detail): Fixed scrolling the detail screen charts on Mac.
+* App (Detail): Fixed a few issues with charts.
+* App (Locations): Added options to use Home, choose a saved location, or keep waiting when current-location lookup takes too long.
+* App (Locations): Fixed the selected state of favorite locations and limited Open in New Window to environments that support multiple windows.
+* App (Locations): Fixed error with no location permissions on iPad and Mac.
+* App (Locations): Fixed a rare issue with duplicate locations.
+* App (Radar): Fixed navigation to Radar when it is in More and fixed radar layer changes not refreshing the map.
+* App (Trips): The final destination now stays on the Weather screen through the end of the trip, with clearer text while the trip is in progress.
+* App (Trips): Fixed overlapping foreground and background refreshes and kept the refresh schedule consistent when switching between Silver and Gold. Silver trips can now refresh in the background when the system allows.
+* App (UI): Improved sidebar and forecast-detail layouts on iPhone Duo and when resizing windows.
+* App (UI): Fixed Settings and Radar toolbar button colors in light and dark appearances.
+* Notifications: Improved Daily Summary wording for feels-like temperatures, precipitation, and other optional data.
+* Notifications (Trips): Reduced repeated forecast-availability alerts, corrected temperature units and rounding, and updated change alerts to use high-temperature changes of at least 6°F rather than low-temperature changes.
+* Watch: Restored colorful weather backgrounds in Smart Stack widgets.
+* Widgets: Updated cloudy backgrounds to gray-blue and fixed hourly temperature positioning in the medium Forecast widget.
+
 # <a name="2.6.0"></a>**[Version 2.6.0](#2.6.0)**
 ##### Highlighted Changes
 * Introducing Rainy Skies Gold! Gold includes faster weather, air quality, and pollen updates along with new weather sources, favorite-location forecasts, expanded History features, and background Trip Planner updates.
@@ -43,7 +108,6 @@ include_in_header: true
 * Notifications: Fixed precipitation notifications being sent repeatedly for the same precipitation event.
 * Watch: Fixed missing Air Quality configuration.
 
-### <a name="changelog"></a>[`Latest`](#changelog)
 # <a name="2.5.0"></a>**[Version 2.5.0](#2.5.0)**
 ##### Highlighted Changes
 * Add Air Quality Index and Pollen information into the app, widgets, and threshold notifications.
