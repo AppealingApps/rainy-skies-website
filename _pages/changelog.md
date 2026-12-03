@@ -8,8 +8,8 @@ include_in_header: true
 
 <!-- ### <a name="roadmap"></a>[`Roadmap`](#roadmap) -->
 
-
-### <a name="upcoming"></a>[`Upcoming`](#upcoming)
+<!-- ### <a name="upcoming"></a>[`Upcoming`](#upcoming) -->
+### <a name="changelog"></a>[`Latest`](#changelog)
 # <a name="2.8.0"></a>**[Version 2.8.0](#2.8.0)**
 ##### Highlighted Changes
 * Records & Achievements tracks your personal weather records and lets you earn trophies for weather milestones, forecast streaks, exploring the app, and more. Your progress syncs through iCloud.
@@ -32,7 +32,6 @@ include_in_header: true
 * App (Locations): Removed the Favorite action from Home, which already counts as a favorite.
 * App (Weather): Fixed the Gold refresh countdown to use the same schedule as weather updates. The footer now shows when a refresh is available.
 
-### <a name="changelog"></a>[`Latest`](#changelog)
 # <a name="2.7.1"></a>**[Version 2.7.1](#2.7.1)**
 ##### Bug Fixes
 * App (UI): Fixed a layout issue with iPad when the keyboard appears.
